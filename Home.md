@@ -1,5 +1,5 @@
 ##Project management
-![Agile board](https://waffle.io/craftsmenlabs/gareth-jvm)
+[Agile board](https://waffle.io/craftsmenlabs/gareth-jvm)
 
 ## Design
 
